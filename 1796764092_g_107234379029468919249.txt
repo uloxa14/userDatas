@@ -1,0 +1,160 @@
+{
+  "success": true,
+  "user": {
+    "loadFiles": [],
+    "guest": false,
+    "id": 84540631,
+    "login": "g_107234379029468919249",
+    "loginDisplay": "shubham",
+    "name": "g_107234379029468919249",
+    "accountType": 1,
+    "level": 1,
+    "premiumPoints": 6,
+    "eventTickets": 0,
+    "experience": 31675,
+    "experienceNextLevel": 33100,
+    "experiencePercents": 95.6949,
+    "bonusExp": 10,
+    "premium": 0,
+    "startPoints": 3,
+    "spawnTimer": 0,
+    "discordLogged": false,
+    "access": 0,
+    "countryCode": "IN",
+    "showPremiumOffer": true,
+    "skins": "pets,1,2,3",
+    "selectedSkins": "",
+    "profileTheme": 0,
+    "profileKey": "95e26824e1cfce73d6c7a41310c72456",
+    "authData": {
+      "key": "hFUkrzaLhXvQeyBYGF/eHNW96McCrFqTQRQ5UMBgpQeePGj4ohLw0IQP6AAYWnxNzj49W43Tt9cghDCzvkcNEmDBH9oB8dNgZb19+htUMNIOIebVkuCGrnBJilCsuR4J6kNtXPT31UC3jM38BbpPCGKCfUY+cyg5+qXZTzEI7iSLpoibgwumVdnQLQkC/hlR5Yn3fCAqUOkvfE8qvfsEQV4WVPoMKEJd3oiVJpoAm6mN105KS7p2igoJJUi9WlTYDjiV1n6QpSnbhOsuf7JxivOBsS41Ngf0kUJMDhwYaWJxe9WNbzOvbXqoCLlQfAdWPl8CxrL+9iDsRjTlykmViw==",
+      "iv": "Ao3bC/iTJ/Cag7piX0Cvhw==",
+      "data": "LA8/w2y6BV7TxwvCIlQYWumLOU4CdTGuB0knsL5DqFgBtwQ4HqeeZZZmAfTOeKtC10C9SoLV79Bhj53g4SGiyQcaGqdmjRPj74j9ynSX885SsqrAFir6gcHbd7oK7EI1"
+    },
+    "hideFlag": true
+  },
+  "dailyQuests": {
+    "1": {
+      "id": 388931831,
+      "type": 2,
+      "amount": 25,
+      "what": "",
+      "reward": 12500,
+      "progress": 13,
+      "slot": 1
+    },
+    "2": {
+      "id": 395685972,
+      "type": 1,
+      "amount": 5,
+      "what": "fly",
+      "reward": 8000,
+      "progress": 0,
+      "slot": 2
+    },
+    "3": {
+      "id": 395685973,
+      "type": 4,
+      "amount": 1,
+      "what": "ghostlyReaper",
+      "reward": 310000,
+      "progress": 0,
+      "slot": 3
+    }
+  },
+  "popups": [],
+  "challenge": {
+    "salt": "1796763869.4591-84540631-ea058ba4f1b3b4157012dac67bdc004a9402254611f9f994c2d55a04d04ef53b",
+    "difficulty": 3
+  },
+  "servers": [
+    {
+      "name": "North-East Europe 1",
+      "ip": "wss://135-136-6-10.evoworld.io",
+      "port": "31850",
+      "location": "EUNE",
+      "players": 147,
+      "maxPlayers": 300
+    },
+    {
+      "name": "West Europe 1",
+      "ip": "wss://147-135-130-181.evoworld.io",
+      "port": "31850",
+      "location": "EUW",
+      "players": 196,
+      "maxPlayers": 300
+    },
+    {
+      "name": "West Europe 2",
+      "ip": "wss://147-135-130-181.evoworld.io",
+      "port": "32850",
+      "location": "EUW",
+      "players": 74,
+      "maxPlayers": 300
+    },
+    {
+      "name": "North America 1",
+      "ip": "wss://199-231-213-9.evoworld.io",
+      "port": "31850",
+      "location": "NA",
+      "players": 277,
+      "maxPlayers": 300
+    },
+    {
+      "name": "North America 2",
+      "ip": "wss://199-231-213-9.evoworld.io",
+      "port": "32850",
+      "location": "NA",
+      "players": 39,
+      "maxPlayers": 300
+    },
+    {
+      "name": "South America 1",
+      "ip": "wss://189-1-168-53.evoworld.io",
+      "port": "31850",
+      "location": "SA",
+      "players": 152,
+      "maxPlayers": 300
+    },
+    {
+      "name": "East Asia 1",
+      "ip": "wss://152-236-16-43.evoworld.io",
+      "port": "31850",
+      "location": "ASE",
+      "players": 46,
+      "maxPlayers": 300
+    },
+    {
+      "name": "South-East Asia 1",
+      "ip": "wss://15-235-181-25.evoworld.io",
+      "port": "31850",
+      "location": "ASSE",
+      "players": 35,
+      "maxPlayers": 300
+    },
+    {
+      "name": "South Asia 1",
+      "ip": "wss://148-113-47-158.evoworld.io",
+      "port": "31850",
+      "location": "ASS",
+      "players": 35,
+      "maxPlayers": 300
+    },
+    {
+      "name": "West Asia 1",
+      "ip": "wss://146-70-241-26.evoworld.io",
+      "port": "31850",
+      "location": "ASW",
+      "players": 42,
+      "maxPlayers": 300
+    },
+    {
+      "name": "Australia 1",
+      "ip": "wss://139-99-208-195.evoworld.io",
+      "port": "31850",
+      "location": "AUS",
+      "players": 48,
+      "maxPlayers": 300
+    }
+  ]
+}
