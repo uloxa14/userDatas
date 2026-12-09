@@ -1,0 +1,162 @@
+{
+  "success": true,
+  "user": {
+    "loadFiles": [],
+    "guest": false,
+    "id": 101898489,
+    "login": "g_110927637606061807696",
+    "loginDisplay": "Lê Hoàng Anh",
+    "name": "g_110927637606061807696",
+    "accountType": 1,
+    "level": 12,
+    "premiumPoints": 4,
+    "eventTickets": 0,
+    "experience": 9250657,
+    "experienceNextLevel": 12276100,
+    "experiencePercents": 75.355,
+    "bonusExp": 160,
+    "premium": 0,
+    "startPoints": 3,
+    "spawnTimer": 0,
+    "discordLogged": false,
+    "access": 0,
+    "countryCode": "VN",
+    "specialCode": "Akax",
+    "specialCodeBonus": 40,
+    "specialCodeValid": "2030-12-31 23:59:59",
+    "showPremiumOffer": true,
+    "skins": "pets,1,2,3",
+    "selectedSkins": "pets:3,grimReaper:1",
+    "profileTheme": 0,
+    "profileKey": "a383aa0d19f8f03a00e0dc963a9cde6b",
+    "authData": {
+      "key": "kSQY/eH/QLZvffVXEPO1xTF99d+fd9/AQayAmQoBgdr0+dvY1NAkccq2tV7DWRmpW1YfSEKPs3E1IdG+e//a2GOtOmcGZWJpn7GTtlP17t1LJjs1KV5OxmcJPg3W3DbqXSUKCDCR6YPZ7j97nhOsEud2X5S8+T6OiV+uIdFAjVSQ2gRKeVilPP0NKAiLsXJQJfVvpxetd+Sh65F3itZdDRQnZQRDb1QisUnJTAUsWb6k9i41qt+ZJkRpjGn3BVwGGlqVNvovyryLFub/qNKfS/H7iyBUhtXMDw38AbOyMnrknBWD9XpE9q6w8bWkPnxPo+T8QNhFnCyzdlO5QPhHbQ==",
+      "iv": "/0tvAZSJizcGK/oTK27eew==",
+      "data": "GWTjqyuSaPHw+nuAuYZOPXguWmjGnUl6TGkVxwxM5813isYCIyZreL4nx7u8IsZWiPf673oSi1U8GLuRZ4E4oncjrpRw0yX9mHi++MZuBHizQagzzy4zfekEiaGuo00F"
+    }
+  },
+  "dailyQuests": {
+    "1": {
+      "id": 395320992,
+      "type": 1,
+      "amount": 30,
+      "what": "player",
+      "reward": 285000,
+      "progress": 6,
+      "slot": 1
+    },
+    "2": {
+      "id": 395320993,
+      "type": 4,
+      "amount": 1,
+      "what": "alienBigEye",
+      "reward": 253500,
+      "progress": 0,
+      "slot": 2
+    },
+    "3": {
+      "id": 394711856,
+      "type": 1,
+      "amount": 2,
+      "what": "pumpkinGhost",
+      "reward": 891500,
+      "progress": 0,
+      "slot": 3
+    }
+  },
+  "popups": [],
+  "challenge": {
+    "salt": "1796822658.2231-101898489-0ddce455322a9b977e618b47b2d2a01d06f060f8dee8d7ff5dc16c17d490697b",
+    "difficulty": 3
+  },
+  "servers": [
+    {
+      "name": "North-East Europe 1",
+      "ip": "wss://135-136-6-10.evoworld.io",
+      "port": "31850",
+      "location": "EUNE",
+      "players": 268,
+      "maxPlayers": 300
+    },
+    {
+      "name": "North-East Europe 2",
+      "ip": "wss://135-136-6-10.evoworld.io",
+      "port": "32850",
+      "location": "EUNE",
+      "players": 27,
+      "maxPlayers": 300
+    },
+    {
+      "name": "West Europe 1",
+      "ip": "wss://147-135-130-181.evoworld.io",
+      "port": "31850",
+      "location": "EUW",
+      "players": 295,
+      "maxPlayers": 300
+    },
+    {
+      "name": "West Europe 2",
+      "ip": "wss://147-135-130-181.evoworld.io",
+      "port": "32850",
+      "location": "EUW",
+      "players": 99,
+      "maxPlayers": 300
+    },
+    {
+      "name": "North America 1",
+      "ip": "wss://199-231-213-9.evoworld.io",
+      "port": "31850",
+      "location": "NA",
+      "players": 143,
+      "maxPlayers": 300
+    },
+    {
+      "name": "South America 1",
+      "ip": "wss://189-1-168-53.evoworld.io",
+      "port": "31850",
+      "location": "SA",
+      "players": 99,
+      "maxPlayers": 300
+    },
+    {
+      "name": "East Asia 1",
+      "ip": "wss://152-236-16-43.evoworld.io",
+      "port": "31850",
+      "location": "ASE",
+      "players": 84,
+      "maxPlayers": 300
+    },
+    {
+      "name": "South-East Asia 1",
+      "ip": "wss://15-235-181-25.evoworld.io",
+      "port": "31850",
+      "location": "ASSE",
+      "players": 158,
+      "maxPlayers": 300
+    },
+    {
+      "name": "South Asia 1",
+      "ip": "wss://148-113-47-158.evoworld.io",
+      "port": "31850",
+      "location": "ASS",
+      "players": 106,
+      "maxPlayers": 300
+    },
+    {
+      "name": "West Asia 1",
+      "ip": "wss://146-70-241-26.evoworld.io",
+      "port": "31850",
+      "location": "ASW",
+      "players": 78,
+      "maxPlayers": 300
+    },
+    {
+      "name": "Australia 1",
+      "ip": "wss://139-99-208-195.evoworld.io",
+      "port": "31850",
+      "location": "AUS",
+      "players": 77,
+      "maxPlayers": 300
+    }
+  ]
+}
