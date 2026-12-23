@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "user": {
+    "loadFiles": [],
+    "guest": false,
+    "id": 109379880,
+    "login": "g_109144674952860432511",
+    "loginDisplay": "Kamolpodshokulov",
+    "name": "g_109144674952860432511",
+    "accountType": 1,
+    "level": 18,
+    "premiumPoints": 3,
+    "eventTickets": 55,
+    "experience": 5844504,
+    "experienceNextLevel": 58683100,
+    "experiencePercents": 9.9594,
+    "bonusExp": 270,
+    "premium": 1,
+    "premiumTime": "2026-12-24 09:34:40",
+    "startPoints": 0,
+    "spawnTimer": 0,
+    "discordLogged": false,
+    "access": 0,
+    "countryCode": "UZ",
+    "specialCode": "dora",
+    "specialCodeBonus": 40,
+    "specialCodeValid": "2030-12-31 23:59:59",
+    "premiumBonus": 50,
+    "showPremiumOffer": true,
+    "skins": "pets,1,2,3;grimReaper,1",
+    "selectedSkins": "pets:1",
+    "profileTheme": 0,
+    "profileKey": "38d4e77b3fc29aa20a2ffe7400c79a96",
+    "authData": {
+      "key": "QpJSRd70K0Pv7lp3+Cx3IsgasG+9ojiRgoguXRkiQWcVSuEhq5Mu6nizp+cxHNkhy/l2IrV5afjNg1XRuG4Z6cH2TgV526PUrqzDABAzArp807L8o1jFhiDVADv7OAO4jxPkaensTWfBkv9/FEvr2oUlkKPbalnDKzZoPt4CTdcwLW1J+XhOH/M+jJP4Q0IflVy6IVhfqjDqBz/L1dyv9aNO6ODE3t/hNeoKDcha03s+bmadUIq/OwrESJ6A8ogdZopgbU/KYlYnMRUvv+DCQbz/aILdV5g7FQmpQWPGxtMp8FDNGW2j+1p/Cx36/bYCgqTs5GtrakGAS+sliIH16w==",
+      "iv": "fXG+LmjXLL2CrBk2+QoA9g==",
+      "data": "5oY2o3KBoT8z5pX85k3o5v6LbwZOzLy3L2JgF/e6U5KYkvM3cAb2rAHq9731i2LvZJ0eOB8ed/GR5j7Lal7vO8L5Ty31KuemEHw4o16otCFcfBwFexDVhGCL/MClblxk8BSwfidrEKwXAbihQBHUpg=="
+    }
+  },
+  "dailyQuests": {
+    "1": {
+      "startTime": 20366
+    },
+    "2": {
+      "startTime": 70266
+    },
+    "3": {
+      "startTime": 71679
+    }
+  },
+  "popups": [],
+  "challenge": {
+    "salt": "1798019968.0702-109379880-ef61418ff83d443b2213177b196c9777d4d48522bc0f66c1037567d6f5488430",
+    "binding": "93b0c143b96fce8c705e531d318b76000f1ddb69c46cef5ea159cf01a65bb2ed.72307ac1f79e28e6c5a2201d2e76cfea47276b8afcdc9d1767c74aecf413522f",
+    "socketPublicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgewLncDBGppYBIG39SHPH_XQkjYD_0c8j84QjZa6g6WMgq0VV1KJvpk-qONx54weOtB-6z4lVj4-qu6Py8g8XA",
+    "difficulty": 3
+  },
+  "servers": [
+    {
+      "name": "North-East Europe 1",
+      "ip": "wss://135-136-6-10.evoworld.io",
+      "port": "31860",
+      "location": "EUNE",
+      "players": 148,
+      "maxPlayers": 300
+    },
+    {
+      "name": "West Europe 1",
+      "ip": "wss://147-135-130-181.evoworld.io",
+      "port": "31860",
+      "location": "EUW",
+      "players": 291,
+      "maxPlayers": 300
+    },
+    {
+      "name": "West Europe 2",
+      "ip": "wss://147-135-130-181.evoworld.io",
+      "port": "32860",
+      "location": "EUW",
+      "players": 104,
+      "maxPlayers": 300
+    },
+    {
+      "name": "North America 1",
+      "ip": "wss://199-231-213-9.evoworld.io",
+      "port": "31860",
+      "location": "NA",
+      "players": 83,
+      "maxPlayers": 300
+    },
+    {
+      "name": "South America 1",
+      "ip": "wss://189-1-168-53.evoworld.io",
+      "port": "31860",
+      "location": "SA",
+      "players": 76,
+      "maxPlayers": 300
+    },
+    {
+      "name": "East Asia 1",
+      "ip": "wss://152-236-16-43.evoworld.io",
+      "port": "31860",
+      "location": "ASE",
+      "players": 108,
+      "maxPlayers": 300
+    },
+    {
+      "name": "South-East Asia 1",
+      "ip": "wss://15-235-181-25.evoworld.io",
+      "port": "31860",
+      "location": "ASSE",
+      "players": 129,
+      "maxPlayers": 300
+    },
+    {
+      "name": "South Asia 1",
+      "ip": "wss://148-113-47-158.evoworld.io",
+      "port": "31860",
+      "location": "ASS",
+      "players": 106,
+      "maxPlayers": 300
+    },
+    {
+      "name": "West Asia 1",
+      "ip": "wss://146-70-241-26.evoworld.io",
+      "port": "31860",
+      "location": "ASW",
+      "players": 80,
+      "maxPlayers": 300
+    },
+    {
+      "name": "Australia 1",
+      "ip": "wss://139-99-208-195.evoworld.io",
+      "port": "31860",
+      "location": "AUS",
+      "players": 76,
+      "maxPlayers": 300
+    }
+  ]
+}
